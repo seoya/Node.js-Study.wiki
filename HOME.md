@@ -1,6 +1,6 @@
 # Node.js
 ## Basic
-* javascript 와 Node.js
+* [javascript & Node.js](https://github.com/seoya/Node.js-Study/wiki/javascript-%EC%99%80-Node.js)
 * 설치 및 실행
 * 간단한 웹앱 만들기
 
