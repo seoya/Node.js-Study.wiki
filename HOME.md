@@ -5,8 +5,7 @@
 * [간단한 웹앱 만들기](https://github.com/seoya/Node.js-Study/wiki/%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%9B%B9%EC%95%B1-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 ## module
-* 모듈 - 기초
-* 모듈 - npm
+* [모듈 (NPM)](https://github.com/seoya/Node.js-Study/wiki/%EB%AA%A8%EB%93%88-(NPM))
 
 ## framework
 * express 소개
