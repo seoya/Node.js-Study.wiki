@@ -8,8 +8,7 @@
 * [모듈 (NPM)](https://github.com/seoya/Node.js-Study/wiki/%EB%AA%A8%EB%93%88-(NPM))
 
 ## framework
-* express 소개
-* express 설치
+* [Express 소개 & 설치](https://github.com/seoya/Node.js-Study/wiki/Express-:-%EC%86%8C%EA%B0%9C)
 * express 로 간단한 웹앱 만들기
 
 ## template engine
