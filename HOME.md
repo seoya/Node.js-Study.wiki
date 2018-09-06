@@ -9,7 +9,7 @@
 
 ## framework
 * [Express 소개 & 설치](https://github.com/seoya/Node.js-Study/wiki/Express-:-%EC%86%8C%EA%B0%9C)
-* express 로 간단한 웹앱 만들기
+* Express 로 간단한 웹앱 만들기
 
 ## template engine
 
