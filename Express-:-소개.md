@@ -51,6 +51,7 @@ Is this ok? (yes) yes
 **=> package.json 파일이 생성됨을 확인하자!**
 
 3. 설치
-```
+```bash
 $ npm install express --save
 ```
+**=> package-lock.json 파일이 생성됨을 확인하자!**
