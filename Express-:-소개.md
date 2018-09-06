@@ -54,4 +54,4 @@ Is this ok? (yes) yes
 ```bash
 $ npm install express --save
 ```
-**=> package-lock.json 파일이 생성됨을 확인하자!**
+**=> package-lock.json 파일, node_modules 폴더가 생성됨을 확인하자!**
