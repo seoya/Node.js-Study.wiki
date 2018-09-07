@@ -94,7 +94,7 @@ ex) 'developerA'라는 별칭으로 target 브랜치를 checkout 받으며 로�
 ```
 git branch
 ```
-![image.png](/files/2278238842624462877)
+
 
 - 해당 브랜치에서 작업을 진행하면 됩니다. (pull > commit > push)
 
@@ -119,7 +119,7 @@ git checkout -b devloperB(별칭) devB/markup_B
 ```
 git branch
 ```
-![image.png](/files/2280291668951426463)
+
 - 해당 브랜치에서 작업을 진행하면 됩니다. (pull > commit > push)
 
 ## 브랜치 스위칭 (:writing_hand:중요)
@@ -131,8 +131,7 @@ git checkout [로컬 브랜치명]
 ```
 ex) 개발자A 브랜치에서 작업하는 도중에 개발자B 브랜치로 스위칭하기
 [스위칭 전] 개발자A 브랜치에 위치
-![image.png](/files/2280368815589045269)
-![image.png](/files/2280370027299551650)
+
 => A 브랜치에 존재하는 파일 내역
 
 
@@ -140,8 +139,7 @@ ex) 개발자A 브랜치에서 작업하는 도중에 개발자B 브랜치로 �
 ```
 [pubDev@isddb git-test]$ git checkout developerB
 ```
-![image.png](/files/2280369090915548247)
-![image.png](/files/2280371146535842738)
+
 => B 브랜치에 존재하는 파일 내역
 
 **∴ A브랜치와 B브랜치에 있는 파일이 상이함을 확인 할 수 있음**
@@ -150,18 +148,17 @@ ex) 개발자A 브랜치에서 작업하는 도중에 개발자B 브랜치로 �
 <span style="color:#e11d21">※ 작업내역이 남아있는 상태에서 브랜치를 스위칭 했을 때, 에러가 날 수 있습니다! 그런경우 스태시를 활용하면 됩니다.</span>
 참고 : https://backlog.com/git-tutorial/kr/stepup/stepup1_3.html
 - test.txt 파일을 수정한 상태
-![image.png](/files/2291088363532556409)
+
 - 작업내역을 임의의 공간에 담아두기
 ```
 git stash
 ```
-![image.png](/files/2291088743383421652)
 
 - 작업내역 꺼내기
 ```
 git stash pop
 ```
-![image.png](/files/2291088885239151659)
+
 ## commit
 : 작업이 완료된 후 작업 내역을 커밋합니다. (기존과 동일)
 ```
@@ -181,7 +178,6 @@ ex) 개발자B의 markup_B 브랜치로 로컬 브랜치(developerB) push
 
 ## merge
 : 각 개발자는 퍼블리셔가 push 한 내용을 origin/master로 병합합니다.
-![image.png](/files/2280302942547986792)
 ※ merge > pull request 시, 체크박스가 디폴트로 체크되어있습니다. (병합하면서 해당 브랜치를 삭제하겠다는 뜻)
 <span style="color:#e11d21">브랜치를 병합 후에도 사용하려면 체크를 해제해야합니다.</span>
 
@@ -207,7 +203,6 @@ git branch
 ```
 git checkout [브랜치명]
 ```
-![image.png](/files/2280369090915548247)
 
 
 ### <span style="color:#0052cc">개발자</span>
