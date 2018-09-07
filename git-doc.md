@@ -46,23 +46,15 @@ git config –local user.email ‘마크업담당자 메일주소’
 ```
 git remote add [별칭] [reomte git url]
 ```
-ex) [@서윤아](dooray://1387695619080878080/members/1601495518076222425 "member")저장소 연결
-```
-[pubDev@isddb godo-50.13]$ git remote add devA https://seoyoonah@git.godo.co.kr/seoyoonah/godo-50.13.git
-```
+
 4. remote 연결 확인
 ```
 git remote -v
 ```
-![image.png](/files/2278238186916049383)
 ## <span style="color:#e11d21">퍼블리셔</span> : 작업 직전 설정
 - remote 소스 당겨받기 (개발자 저장소의 브랜치를 반영해주어야 하기 때문에 꼭 해당 과정을 거쳐야 합니다.)
 ```
 git pull [remote 명]
-```
-ex) 연결한 devA의 reomte 소스 당겨받기
-```
-[pubDev@isddb godo-50.13]$ git pull devA
 ```
 ※ 해당 과정에서 pull 이 잘 받아지지 않는 경우,(작업내역 혼재) reset 시킨다.
 ```
@@ -75,20 +67,12 @@ git reset --hard HEAD
 ```
 git branch [브랜치명(별칭)]
 ```
-ex) 개발자의 remote에 markup_A라는 브랜치 생성 (신규로 파일이 생성되는 경우, 해당 브랜치에는 생성한 파일이 포함되어있어야 합니다.)
-```
-[developer@isddb godo-50.13]$ git branch markup_A
-```
 
 ## <span style="color:#e11d21">퍼블리셔</span> : 브랜치 checkout
 - (협의필요) 해당 내용이 복잡하다면 이 과정은 개발 담당자가 셋팅해줍니다.
 - target 브랜치가 생성되면 퍼블리셔도 로컬에 브랜치를 생성하며 동시에 target 브랜치를 checkout 합니다.
 ```
 git checkout -b [local 브랜치명] [remote명]/[remote 브랜치명]
-```
-ex) 'developerA'라는 별칭으로 target 브랜치를 checkout 받으며 로컬 브랜치를 생성합니다.
-```
-[pubDev@isddb godo-50.13]$ git checkout -b devloperA devA/markup_A
 ```
 - 브랜치가 잘 생성되었는지 확인합니다.
 ```
@@ -108,9 +92,7 @@ git branch
 ```
 git branch [브랜치명(별칭)]
 ```
-```
-[developer@isddb godo-50.13]$ git branch markup_B
-```
+
 - 생성된 target 브랜치를 퍼블리셔 계정에서 로컬에 생성하며 동시에 checkout 합니다.
 ```
 git checkout -b devloperB(별칭) devB/markup_B
@@ -134,11 +116,7 @@ ex) 개발자A 브랜치에서 작업하는 도중에 개발자B 브랜치로 �
 
 => A 브랜치에 존재하는 파일 내역
 
-
 [스위칭 후] 개발자B 브랜치로 스위칭
-```
-[pubDev@isddb git-test]$ git checkout developerB
-```
 
 => B 브랜치에 존재하는 파일 내역
 
@@ -171,10 +149,6 @@ git commit -m '#100 Promotion'
 ```
 git push [remote명] [local 브랜치명]:[remote 브랜치명]
 ```
-ex) 개발자B의 markup_B 브랜치로 로컬 브랜치(developerB) push
-```
-[pubDev@isddb godo-50.13]$ git push devB developerB:markup_B
-```
 
 ## merge
 : 각 개발자는 퍼블리셔가 push 한 내용을 origin/master로 병합합니다.
@@ -187,10 +161,6 @@ ex) 개발자B의 markup_B 브랜치로 로컬 브랜치(developerB) push
 - 싱크를 맞췄다면 퍼블리셔는 pull 을 실행합니다.
 ```
 git pull [remote명] [remote 브랜치명]:[local 브랜치명]
-```
-ex) 개발자B의 markup_B 브랜치 변경사항을 로컬 브랜치(developerB)에 pull
-```
-[pubDev@isddb godo-50.13]$ git pull devB markup_B:developerB
 ```
 
 ## 주의사항
