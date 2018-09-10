@@ -12,6 +12,9 @@
 * Express 로 간단한 웹앱 만들기
 
 ## template engine
+* [jade 소개 및 사용](https://github.com/seoya/Node.js-Study/wiki/jade-%EC%86%8C%EA%B0%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9)
+
+## Node.js & MYSQL 실습 project
 
 ## 참고 사이트
 - 생활코딩 : [https://opentutorials.org/course/2136](https://opentutorials.org/course/2136)
