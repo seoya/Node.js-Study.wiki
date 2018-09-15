@@ -18,6 +18,10 @@
 ## MYSQL - mini project (CRUD)
 * [Setting](https://github.com/seoya/Node.js-Study/wiki/git-%EC%97%B0%EB%8F%99)
 * [MYSQL 연동](https://github.com/seoya/Node.js-Study/wiki/MYSQL-%EC%97%B0%EB%8F%99)
+* READ - 라우팅
+* CREATE - 데이터 추가
+* UPDATE - 데이터 수정
+* DELETE - 데이터 삭제
 
 ## 참고 사이트
 - 생활코딩 : [https://opentutorials.org/course/2136](https://opentutorials.org/course/2136)
