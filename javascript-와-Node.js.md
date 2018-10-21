@@ -9,7 +9,7 @@
 ## Node.js
 - [V8](https://en.wikipedia.org/wiki/Chrome_V8) + [event-driven](http://jasonim.me/dev/146) + [non-blocking IO](https://tech.peoplefund.co.kr/2017/08/02/non-blocking-asynchronous-concurrency.html)
 - 브라우저 뿐 아니라 서버에서도 동작 가능
-- javascript = language / Node.js = runtume
+- javascript = language / Node.js = runtime
 - ex) alert('Hello World!'); 를 실행 할 때 alert function 자체는 웹 브라우저에서 동작하는 javascript 함수이므로 브라우저에서는 동작하지만, Node.js에서는 동작하지 않음
 - Python, Ruby, PHP, JAVA 와 동일 선상에 있는 언어
 - 성능이 좋음 (V8 엔진 사용)
