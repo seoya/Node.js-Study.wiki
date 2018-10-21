@@ -11,7 +11,7 @@
 - [공식 사이트](https://www.npmjs.com/)
 
 ## 설치 및 사용
-1. 모듈을 전역에 설치
+1. 모듈을 전역에 설치 (-g 옵션)
 ```
 npm install uglify-js -g
 ```
